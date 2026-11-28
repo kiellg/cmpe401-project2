@@ -9,7 +9,7 @@ This project reproduces two official Keras time-series examples and explores how
 
 Both baseline examples were run in Google Colab. For the improvement task, I chose the LSTM forecasting model and tested three changes separately: increasing the number of LSTM units, reducing the learning rate, and reducing the batch size. This keeps the comparisons relatively simple: each experimental run changes one setting from the original LSTM baseline.
 
-The notebooks use code adapted from the official Keras examples, which are linked in the [References](#references) section.
+The notebooks use code adapted from the official Keras examples, which are linked in the [References](#7-references) section.
 
 ## Repository Contents
 
@@ -155,7 +155,7 @@ The notebooks were run using Google Colab with a T4 GPU runtime. Colab environme
 
 Important: Because model initialization and Colab environments may vary, exact numerical reproduction is not guaranteed without tighter control of random seeds and package versions.
 
-## 7. References and Acknowledgment
+## 7. References
 
 - Keras, [Timeseries classification with a Transformer model](https://keras.io/examples/timeseries/timeseries_classification_transformer/).
 - Keras, [Timeseries forecasting for weather prediction](https://keras.io/examples/timeseries/timeseries_weather_forecasting/).
