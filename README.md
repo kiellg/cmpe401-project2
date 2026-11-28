@@ -1,4 +1,4 @@
-# CMPE 401 Project 2 — Time-Series Classification and Forecasting
+# CMPE 401 Project 2 - Time-Series Classification and Forecasting
 
 ## Project Overview
 
