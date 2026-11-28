@@ -18,7 +18,7 @@ cmpe401-project2/
 ├── README.md
 ├── .gitignore
 ├── results/
-│   ├── benchmark_results.csv
+│   ├── benchmark_results.xlsx
 │   └── benchmark_comparison.png
 └── notebooks/
     ├── transformer_baseline.ipynb
@@ -101,7 +101,7 @@ I made three separate changes to the LSTM baseline. The other baseline settings 
 | Experiment 2 — Lower learning rate | 32 | 0.0005 | 256 | 8 | 0.11918 | 3 |
 | Experiment 3 — Smaller batch | 32 | 0.001 | 128 | 6 | 0.14777 | 1 |
 
-All MSE results above are validation results, not measurements on an independent test set. Lower MSE is better. The corresponding numerical table is also available in [`results/benchmark_results.csv`](results/benchmark_results.csv).
+All MSE results above are validation results, not measurements on an independent test set. Lower MSE is better. The corresponding numerical table is also available in [`results/benchmark_results.xlsx`](results/benchmark_results.xlsx).
 
 ### Experiment 1: LSTM Units (32 -> 64)
 
